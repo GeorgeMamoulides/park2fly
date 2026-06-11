@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "148940404767",
+    "project_id": "park2fly-9ad03",
+    "storage_bucket": "park2fly-9ad03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148940404767:android:2fc0ec749cf9e59b777d2a",
+        "android_client_info": {
+          "package_name": "com.park2fly.park2fly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4t2m54lFLwa7WlCii-pbQmhvD-f61uyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

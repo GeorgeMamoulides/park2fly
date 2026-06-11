@@ -1,0 +1,1 @@
+C:\src\flutter\bin\flutter.exe create . --platforms web
