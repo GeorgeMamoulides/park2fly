@@ -1,0 +1,34 @@
+name: iOS Simulator Build
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+          
+      - name: Install dependencies
+        run: flutter pub get
+        
+      - name: Build for iOS Simulator
+        run: flutter build ios --simulator --debug --no-codesign
+        
+      - name: Zip Build
+        run: |
+          cd build/ios/iphonesimulator
+          zip -r ../../../ios_build.zip Runner.app
+          
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator-build
+          path: ios_build.zip
